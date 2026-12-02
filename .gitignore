@@ -1,0 +1,15 @@
+﻿__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+.venv/
+venv/
+env/
+python_env/
+*.log
+.DS_Store
+Thumbs.db
+
+# Large trained model files
+03_Handwritten_Digit_Recognizer/models/random_forest_model.pkl
+04_Movie_Recommendation_System/models/movie_similarity.pkl

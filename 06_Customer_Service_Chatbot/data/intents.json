@@ -1,0 +1,156 @@
+{
+    "intents": [
+        {
+            "tag": "greeting",
+            "patterns": [
+                "Hello",
+                "Hi",
+                "Good morning",
+                "Hey there",
+                "How are you?",
+                "Hi there",
+                "Hello customer service",
+                "Good afternoon",
+                "Hey",
+                "Is anyone there?"
+            ],
+            "responses": [
+                "Hello! How can I help you today?",
+                "Welcome! What can I assist you with?"
+            ]
+        },
+        {
+            "tag": "order_status",
+            "patterns": [
+                "Where is my order?",
+                "Track my package",
+                "I want to check my order status",
+                "Has my order been shipped?",
+                "When will my order arrive?",
+                "Where is my package?",
+                "I haven't received my order",
+                "Can you track my shipment?",
+                "What is the status of my delivery?",
+                "My package has not arrived"
+            ],
+            "responses": [
+                "Please provide your order ID to check its status.",
+                "You can track your order using your tracking number."
+            ]
+        },
+        {
+            "tag": "shipping",
+            "patterns": [
+                "How much is shipping?",
+                "What are the delivery charges?",
+                "How long does delivery take?",
+                "Do you offer free shipping?",
+                "Tell me about delivery",
+                "How long will shipping take?",
+                "Is delivery free?",
+                "When can I expect my package?",
+                "Do you deliver to my address?",
+                "What is the shipping cost?"
+            ],
+            "responses": [
+                "Shipping charges and delivery times depend on your location.",
+                "Please check our shipping information for delivery details."
+            ]
+        },
+        {
+            "tag": "returns",
+            "patterns": [
+                "I want to return my product",
+                "How can I return an item?",
+                "Can I exchange my order?",
+                "The product is damaged",
+                "How do I request a return?",
+                "I received the wrong item",
+                "I want to exchange this product",
+                "How do I send an item back?",
+                "Can I return a damaged product?",
+                "I am unhappy with my purchase"
+            ],
+            "responses": [
+                "You can request a return through our customer support team.",
+                "Please provide your order ID and explain the reason for your return."
+            ]
+        },
+        {
+            "tag": "refund",
+            "patterns": [
+                "I want my money back",
+                "How can I get a refund?",
+                "Where is my refund?",
+                "My refund has not arrived",
+                "How long does a refund take?",
+                "When will I receive my money?",
+                "My refund is delayed",
+                "Please process my refund",
+                "I have not received my money back",
+                "How do I get my payment refunded?"
+            ],
+            "responses": [
+                "Refund processing times depend on your payment method.",
+                "Please provide your order ID so our support team can assist."
+            ]
+        },
+        {
+            "tag": "payment",
+            "patterns": [
+                "What payment methods do you accept?",
+                "My payment failed",
+                "I cannot make a payment",
+                "Can I pay by card?",
+                "Is online payment safe?",
+                "My card was declined",
+                "Why was my payment unsuccessful?",
+                "Can I use a credit card?",
+                "I was charged twice",
+                "I have a billing problem"
+            ],
+            "responses": [
+                "We can assist you with payment-related questions.",
+                "Please contact our support team if your payment continues to fail."
+            ]
+        },
+        {
+            "tag": "support",
+            "patterns": [
+                "I need customer support",
+                "Can I speak to an agent?",
+                "I have a problem",
+                "Connect me to a human",
+                "I need assistance",
+                "I want to talk to a representative",
+                "Please connect me with an agent",
+                "Can someone help me?",
+                "I need to report a problem",
+                "I want to contact your team"
+            ],
+            "responses": [
+                "I'll help you find the right support. Please explain your issue.",
+                "You may contact our customer support team for further assistance."
+            ]
+        },
+        {
+            "tag": "goodbye",
+            "patterns": [
+                "Goodbye",
+                "Bye",
+                "See you later",
+                "Thank you, bye",
+                "Have a nice day",
+                "See you soon",
+                "That's all, thanks",
+                "Thank you for your help",
+                "Talk to you later",
+                "Take care"
+            ],
+            "responses": [
+                "Goodbye! Have a great day!",
+                "Thank you for contacting us. See you again!"
+            ]
+        }
+    ]
+}
